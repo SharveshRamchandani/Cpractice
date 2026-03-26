@@ -27,7 +27,6 @@ int main()
         }
         i++;
     }
-
     printf("Length = %d\n",length(str));
 
 }

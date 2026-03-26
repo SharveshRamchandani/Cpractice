@@ -16,7 +16,7 @@ void cleanStr(char str[], char out[])
         i++;
     }
     out[j]='\0';
-}
+}   
 int isAnagram(char a[], char b[])
 {
     int count[256]={0};
